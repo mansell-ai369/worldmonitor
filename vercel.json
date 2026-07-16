@@ -1,5 +1,8 @@
 {
   "ignoreCommand": "bash scripts/vercel-ignore.sh",
+  "installCommand": "npm install --ignore-scripts",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "crons": [],
   "redirects": [
     { "source": "/docs", "destination": "/docs/documentation", "permanent": false },
